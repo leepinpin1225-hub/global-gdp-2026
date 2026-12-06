@@ -98,6 +98,7 @@ How I read it:
 ## Repository
 
 ```
+├── sql/lab_gdp_ranking.sql   # SSMS lab: RANK, PPP ratio, medians, interview practice
 ├── global_gdp_2026.ipynb          # full analysis: extract → clean → analyse → charts
 ├── data/
 │   ├── imf_weo_oct2026_raw.csv    # all years, all indicators (long format)
@@ -107,6 +108,8 @@ How I read it:
 ├── images/                        # charts used in this README
 └── requirements.txt
 ```
+
+**Interactive page:** https://leepinpin1225-hub.github.io/#p8
 
 **Run it yourself:** `pip install -r requirements.txt`, then open the notebook and run all cells. It pulls the latest data straight from the IMF.
 
